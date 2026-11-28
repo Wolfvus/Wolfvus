@@ -1,8 +1,10 @@
 # Omar Guerrero
 
-I build software that gives people control over their data. These are a few projects I share publicly.
+Technical project and product manager focused on data platforms, AI-assisted workflows and automation. I work between business and engineering, translating requirements into usable software and coordinating technical delivery.
 
-[Website](https://omarguerrerox.com/en/) · [Español](https://github.com/Wolfvus/Wolfvus/blob/main/README.es.md)
+I also build hands-on tools that give people control over their data. These are a few projects I share publicly.
+
+[Sitio web](https://omarguerrerox.com/) · [LinkedIn](https://www.linkedin.com/in/guerrero-omar/) · [Español](https://github.com/Wolfvus/Wolfvus/blob/main/README.es.md)
 
 ## Selected work
 

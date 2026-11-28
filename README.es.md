@@ -1,6 +1,8 @@
 # Omar Guerrero
 
-Desarrollo software para que las personas tengan el control de sus datos. Estos son algunos de los proyectos que comparto en público.
+Gestión técnica de proyectos y producto, con enfoque en plataformas de datos, flujos de trabajo con IA y automatización. Trabajo entre negocio e ingeniería, traduciendo requisitos en software útil y coordinando la entrega técnica.
+
+También desarrollo herramientas que permiten a las personas tener el control de sus datos. Estos son algunos de los proyectos que comparto en público.
 
 [Sitio web](https://omarguerrerox.com/) · [English](https://github.com/Wolfvus)
 
