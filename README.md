@@ -4,7 +4,7 @@ Technical project and product manager focused on data platforms, AI-assisted wor
 
 I also build hands-on tools that give people control over their data. These are a few projects I share publicly.
 
-[Sitio web](https://omarguerrerox.com/) · [LinkedIn](https://www.linkedin.com/in/guerrero-omar/) · [Español](https://github.com/Wolfvus/Wolfvus/blob/main/README.es.md)
+[Website](https://omarguerrerox.com/en/) · [LinkedIn](https://www.linkedin.com/in/guerrero-omar/) · [Español](https://github.com/Wolfvus/Wolfvus/blob/main/README.es.md)
 
 ## Selected work
 

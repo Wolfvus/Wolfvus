@@ -4,7 +4,7 @@ Gestión técnica de proyectos y producto, con enfoque en plataformas de datos, 
 
 También desarrollo herramientas que permiten a las personas tener el control de sus datos. Estos son algunos de los proyectos que comparto en público.
 
-[Sitio web](https://omarguerrerox.com/) · [English](https://github.com/Wolfvus)
+[Sitio web](https://omarguerrerox.com/) · [LinkedIn](https://www.linkedin.com/in/guerrero-omar/) · [English](https://github.com/Wolfvus)
 
 ## Proyectos seleccionados
 
